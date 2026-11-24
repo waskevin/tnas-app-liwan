@@ -1,0 +1,6 @@
+services:
+  liwan:
+    image: liwangsheng/dailyhot-web:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
