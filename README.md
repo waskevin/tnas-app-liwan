@@ -1,6 +1,7 @@
 # Liwan for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+Liwan/DailyHot Web 是聚合 B 站、微博、抖音、知乎等平台热榜的前端页面，官方容器监听 80，NAS 映射端口为 10003。它只展示远端 API 数据，不保存业务数据，因此不需要持久化卷。
+
 
 ## 应用信息
 
@@ -18,6 +19,3 @@ docker run -d --name liwan --restart unless-stopped -e TZ=Asia/Shanghai liwangsh
 
 ## 状态
 
-- 本地说明材料已准备。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
