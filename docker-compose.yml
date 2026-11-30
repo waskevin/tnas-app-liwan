@@ -4,3 +4,6 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      API: ${API:-https://hot-api.bbit.fun}
+    ports:
+      - "10003:80"
